@@ -5,7 +5,7 @@
 
 | 프로젝트 | 기간 | 역할 | 저장소 |
 | --- | --- | --- | --- |
-| 하루한개(Haru) - 일일 목표 관리 앱 | 2026.06 ~ 2026.09 | ERD·API 설계, 백엔드 구현 | [haru-backend](https://github.com/team5-haru-todo/haru-backend) |
+| 하루한개(Haru) - 일일 목표 관리 앱 | 2026.06 ~ 2026.09 (교육 수료 후에도 지속) | 담당 도메인 ERD·API 설계, 백엔드 구현 | [haru-backend](https://github.com/team5-haru-todo/haru-backend) |
 | Egg-flow - 협업형 Web IDE | 2026.05 ~ 2026.06 | 팀장, 프로젝트·권한 도메인 | [web-ide-backend](https://github.com/exerciseprojectkiki/web-ide-backend) |
 
 ---
@@ -14,7 +14,7 @@
 
 `Java 17` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `Firebase Admin SDK/FCM`
 
-사용자 인터뷰(45명 이상)를 바탕으로 ERD와 API를 설계하고 백엔드를 구현했습니다.
+사용자 인터뷰(45명 이상)를 바탕으로 담당 도메인의 ERD와 API를 설계하고 백엔드를 구현했으며, 교육 과정 수료(2026.07) 후에도 개발을 이어갔습니다.
 
 ### 1-1. 위젯 전용 토큰: 회전과 재사용 탐지
 
